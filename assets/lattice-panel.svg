@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 360">
+  <defs>
+    <pattern id="trellis" width="44" height="44" patternUnits="userSpaceOnUse">
+      <path d="M-22 22 22 -22 66 22 22 66Z" fill="none" stroke="#B78C58" stroke-width="2.2"/>
+      <path d="M22 7 37 22 22 37 7 22Z" fill="none" stroke="#D7B77F" stroke-width="1.1"/>
+      <circle cx="22" cy="22" r="3.2" fill="#D7B77F"/>
+      <path d="M22 14c2.8-4 5.8-4 8 0-2.2 4-5.2 4-8 0Zm0 16c-2.8 4-5.8 4-8 0 2.2-4 5.2-4 8 0Zm-8-8c-4-2.8-4-5.8 0-8 4 2.2 4 5.2 0 8Zm16 0c4 2.8 4 5.8 0 8-4-2.2-4-5.2 0-8Z" fill="none" stroke="#B78C58" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="180" height="360" fill="#4A2F23"/>
+  <rect x="8" y="8" width="164" height="344" fill="url(#trellis)" stroke="#D7B77F" stroke-width="2"/>
+  <rect x="15" y="15" width="150" height="330" fill="none" stroke="#251B17" stroke-width="2"/>
+</svg>
